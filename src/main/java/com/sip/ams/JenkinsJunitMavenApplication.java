@@ -12,7 +12,7 @@ public class JenkinsJunitMavenApplication {
 		System.out.println("Le calcul donne : " +Calculatrice.somme(10, 5));
 		System.out.println("Le calcul donne : " +Calculatrice.produit(10, 5));
 		
-		System.out.println("Fin du programme : V1.0.0");
+		System.out.println("Fin du programme : V2.0.0");
 	}
 
 }
